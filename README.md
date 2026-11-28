@@ -57,6 +57,23 @@ of the DOSBox config, or press Ctrl+F12 a few times while the game runs.
 | **F1** | Debug: set the time to 5 seconds |
 | **F2** | Debug: set coins to 99 |
 
+## Screenshots
+
+All screenshots were taken from `MARIO.COM` running in DOSBox-X.
+
+| | |
+|---|---|
+| ![Title screen](screenshots/01_title.png) **1. Title screen.** START GAME / EXIT menu, team and section. | ![Gameplay with HUD](screenshots/02_gameplay_hud.png) **2. Gameplay with the full HUD.** Score, coins, world, time, lives and two health hearts. |
+| ![Level start](screenshots/03_scroll_start.png) **3. Camera at the level start** (camera_x = 0). | ![Level end](screenshots/04_scroll_level_end.png) **4. Camera at its last position.** Scrolling has stopped; stairs and flag pole stay on screen. |
+| ![Small hero](screenshots/05_small_hero.png) **5. Small hero.** HP 1: one filled heart. | ![Super hero](screenshots/06_super_hero.png) **6. Super hero after the power gem.** +1000, HP 2: two filled hearts. |
+| ![Coin collected](screenshots/07_coin_collected.png) **7. Map coin collected.** +200, COINS 01. | ![Bonus block coin](screenshots/07b_bonus_block_coin.png) **7b. Bonus ("?") block hit.** The coin pops out (+200) and the block becomes empty. |
+| ![Power gem released](screenshots/08_power_released.png) **8. Power block hit.** The power gem (mushroom role) appears and starts moving. | ![Super breaks brick](screenshots/09_super_breaks_brick.png) **9. Super hero breaks a brick from below.** +50. |
+| ![Small bumps brick](screenshots/10_small_bumps_brick.png) **10. Small hero bumps a brick.** The brick stays and no points are given. | ![Walker stomp](screenshots/11_walker_stomp.png) **11. Walker (Goomba role) stomped.** Flattened sprite, +100. |
+| ![Hurt and blinking](screenshots/14_hurt_blinking.png) **14. Hurt while Super.** Shrinks to Small (one heart) and blinks for 2 s. | ![Enemy death](screenshots/15_enemy_death.png) **15. Death by enemy.** Small hero touched a walker: death hop animation. |
+| ![Pit death](screenshots/16_pit_death.png) **16. Death by pit.** The hero falls below the map (also as Super). | ![Life lost](screenshots/17_life_lost.png) **17. Life-lost screen.** World name, hero icon and lives left. |
+| ![Flag low](screenshots/19_flag_low.png) **19. Flag pole touched near the bottom.** +100. | ![Level complete](screenshots/20_level_complete.png) **20. Level Complete.** 160 s left × 50 = 8000 bonus, final score 11800. |
+| ![Pause](screenshots/21_pause.png) **21. Pause screen.** The picture stays visible; updates and clock are frozen. | ![Game over](screenshots/22_game_over.png) **22. Game Over screen.** Final score and PRESS ENTER. |
+
 ## How the manual's requirements are met
 
 | Manual item | Where in `quest.asm` |
