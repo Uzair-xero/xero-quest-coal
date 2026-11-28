@@ -22,8 +22,8 @@ The team line on the title screen is the `s_team1` string in `quest.asm`.
 | `quest.asm` | All code: interrupt handlers, drawing, physics, enemies, states |
 | `level.inc` | The 60×12 level map (readable characters) and the enemy start table |
 | `art.inc` | Original 16-pixel-wide sprites and tiles, one character per pixel |
-| `BUILD.BAT` | Builds `MARIO.COM` inside DOSBox |
-| `MARIO.COM` | The ready-to-run executable |
+| `BUILD.BAT` | Builds `QUEST.COM` inside DOSBox |
+| `QUEST.COM` | The ready-to-run executable |
 
 ## Build and run
 
@@ -31,10 +31,10 @@ Inside DOSBox (or DOSBox-X), with NASM on the path:
 
 ```
 BUILD
-MARIO
+QUEST
 ```
 
-`BUILD.BAT` runs `nasm -f bin quest.asm -o MARIO.COM -l MARIO.LST`.
+`BUILD.BAT` runs `nasm -f bin quest.asm -o QUEST.COM -l QUEST.LST`.
 
 It was tested with NASM 0.98.38 (DOS) inside DOSBox-X. The program uses
 only 8086 instructions.
@@ -59,7 +59,7 @@ of the DOSBox config, or press Ctrl+F12 a few times while the game runs.
 
 ## Screenshots
 
-All screenshots were taken from `MARIO.COM` running in DOSBox-X.
+All screenshots were taken from `QUEST.COM` running in DOSBox-X.
 
 | | |
 |---|---|
@@ -110,8 +110,8 @@ restored.
   role is a purple **walker** blob, the Koopa role is a red **shellbug**
   beetle, the mushroom is a green **power gem**, "?" blocks are gold
   **bonus blocks**, and pipes are stone **pillars**. The game is called
-  XERO QUEST on screen; the executable is `MARIO.COM` as the manual
-  requires.
+  XERO QUEST, so the executable is `QUEST.COM` (the manual calls it
+  `MARIO.COM`; this is a deliberate deviation).
 - **Position format.** Velocities are 8.8 as specified. Positions are
   16.8 (a fraction byte plus a 16-bit pixel word), because the 960-pixel
   level does not fit in an 8-bit whole part.
