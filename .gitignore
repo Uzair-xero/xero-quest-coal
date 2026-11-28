@@ -1,0 +1,6 @@
+# assembler listings and old build output
+*.LST
+*.lst
+QUEST.COM
+# personal notes
+book_rules_ch1-8.md
