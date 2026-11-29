@@ -73,6 +73,7 @@ All screenshots were taken from `QUEST.COM` running in DOSBox-X.
 | ![Pit death](screenshots/16_pit_death.png) **16. Death by pit.** The hero falls below the map (also as Super). | ![Life lost](screenshots/17_life_lost.png) **17. Life-lost screen.** World name, hero icon and lives left. |
 | ![Flag low](screenshots/19_flag_low.png) **19. Flag pole touched near the bottom.** +100. | ![Level complete](screenshots/20_level_complete.png) **20. Level Complete.** 160 s left × 50 = 8000 bonus, final score 11800. |
 | ![Pause](screenshots/21_pause.png) **21. Pause screen.** The picture stays visible; updates and clock are frozen. | ![Game over](screenshots/22_game_over.png) **22. Game Over screen.** Final score and PRESS ENTER. |
+| ![Exit to DOS](screenshots/23_exit_to_dos.png) **23. Clean exit to DOS.** Text mode is back and the DOS keyboard works (`dir quest` typed at the prompt). | |
 
 ## How the manual's requirements are met
 
